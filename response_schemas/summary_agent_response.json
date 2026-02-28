@@ -1,0 +1,38 @@
+{
+  "agent_name": "Summary Agent",
+  "agent_id": "69a27a0fd6fa89687c20af6f",
+  "description": "Analyzes research papers, news articles, and blog content to extract structured bullet-point highlights including main points, key statistics, and important quotes. Adapts extraction depth based on content type and length.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "content_type": "string",
+    "title": "string",
+    "main_points": [
+      "string"
+    ],
+    "key_statistics": [
+      "string"
+    ],
+    "important_quotes": [
+      "string"
+    ],
+    "word_count": "number",
+    "summary_sentence": "string"
+  },
+  "example_response": {
+    "content_type": "Detected type of content: research_paper, news_article, or blog_post",
+    "title": "Detected or generated title for the content",
+    "main_points": [
+      "sample string"
+    ],
+    "key_statistics": [
+      "sample string"
+    ],
+    "important_quotes": [
+      "sample string"
+    ],
+    "word_count": 0,
+    "summary_sentence": "One-sentence summary of the entire content"
+  }
+}
